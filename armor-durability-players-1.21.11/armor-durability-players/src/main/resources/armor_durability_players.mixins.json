@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "ru.holyworld.armordura.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EquipmentLayerDurabilityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

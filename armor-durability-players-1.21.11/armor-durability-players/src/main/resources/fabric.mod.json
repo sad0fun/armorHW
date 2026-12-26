@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "armor_durability_players",
+  "version": "${version}",
+  "name": "Armor Durability On Players",
+  "description": "Подсветка и цифры процентов прочности надетой брони на игроках (1.21.11).",
+  "environment": "client",
+  "icon": "assets/armor_durability_players/icon.png",
+  "entrypoints": {
+    "client": [
+      "ru.holyworld.armordura.ArmorDurabilityPlayersClient"
+    ]
+  },
+  "mixins": [
+    "armor_durability_players.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  }
+}
